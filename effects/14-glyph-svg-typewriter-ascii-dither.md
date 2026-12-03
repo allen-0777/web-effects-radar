@@ -10,8 +10,8 @@
 新專案預覽：文字用字型解析成 SVG 逐字形描繪出現；整個 3D 場景再套 ASCII＋抖動 pass；每枚硬幣各有一條物理模擬的繩子。
 
 ## 用到的技術
-- **已證實**（作者或原頁面明說）：貼文列出：fonts parsed to SVG for glyph-by-glyph typewriter reveals、WebGL ASCII + dither pass on the full 3D scene、physics-driven strings。
-- **推測**（我的判斷，未證實）：無。
+- **已證實**：貼文列出：fonts parsed to SVG for glyph-by-glyph typewriter reveals、WebGL ASCII + dither pass on the full 3D scene、physics-driven strings。
+- **推測**：無。
 
 ## 作者有沒有公開 prompt 或原始碼
 未查到。
@@ -24,6 +24,3 @@
 
 ## 手機效能風險
 高：全場景後製加物理。
-
----
-本頁只有連結與原創簡述，未搬運他人影片、圖片或程式碼。查證日期：2026-12-03（台北時間）。

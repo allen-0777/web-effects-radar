@@ -10,8 +10,8 @@
 在瀏覽器即時把影片畫面依亮度轉成等寬字元密度階梯，作者稱 60fps。
 
 ## 用到的技術
-- **已證實**（作者或原頁面明說）：貼文：real-time pixel to ASCII video shader、samples video canvas luminance、monospace ASCII density ramp、60fps。
-- **推測**（我的判斷，未證實）：無。
+- **已證實**：貼文：real-time pixel to ASCII video shader、samples video canvas luminance、monospace ASCII density ramp、60fps。
+- **推測**：無。
 
 ## 作者有沒有公開 prompt 或原始碼
 貼文有連結；未查到。
@@ -24,6 +24,3 @@
 
 ## 手機效能風險
 中：影片解碼加每幀重繪。
-
----
-本頁只有連結與原創簡述，未搬運他人影片、圖片或程式碼。查證日期：2026-12-03（台北時間）。

@@ -10,8 +10,8 @@
 快速、好玩、持續動態的捲動式網站，連播放鈕都有自己的編舞動畫。
 
 ## 用到的技術
-- **已證實**（作者或原頁面明說）：貼文：scroll-driven、GSAP powered；附 https://tympanus.net/codrops/2026/09/16/house-of-yellow/ 。
-- **推測**（我的判斷，未證實）：無。
+- **已證實**：貼文：scroll-driven、GSAP powered；附 https://tympanus.net/codrops/2026/09/16/house-of-yellow/ 。
+- **推測**：無。
 
 ## 作者有沒有公開 prompt 或原始碼
 文章是案例介紹，是否附程式碼：未查到。
@@ -24,6 +24,3 @@
 
 ## 手機效能風險
 中到高。
-
----
-本頁只有連結與原創簡述，未搬運他人影片、圖片或程式碼。查證日期：2026-12-03（台北時間）。

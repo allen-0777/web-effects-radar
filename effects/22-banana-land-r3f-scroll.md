@@ -10,8 +10,8 @@
 捲動驅動的 3D 網站，整座主題樂園可探索。
 
 ## 用到的技術
-- **已證實**（作者或原頁面明說）：貼文：Astra 6、React、Three.js、React Three Fiber、GSAP ScrollTrigger、Vite。
-- **推測**（我的判斷，未證實）：無。
+- **已證實**：貼文：Astra 6、React、Three.js、React Three Fiber、GSAP ScrollTrigger、Vite。
+- **推測**：無。
 
 ## 作者有沒有公開 prompt 或原始碼
 未查到。
@@ -24,6 +24,3 @@
 
 ## 手機效能風險
 高：整個 3D 場景。
-
----
-本頁只有連結與原創簡述，未搬運他人影片、圖片或程式碼。查證日期：2026-12-03（台北時間）。

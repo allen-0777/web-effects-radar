@@ -10,8 +10,8 @@
 一張肖像轉成 ASCII，有六種即時視覺模式、彈簧物理的滑鼠互動、彩色震波、片假名下落（解碼雨）與孔版印刷紙質感。
 
 ## 用到的技術
-- **已證實**（作者或原頁面明說）：貼文：由 Gemini 4 Neon 產生，全部跑在純 2D Canvas、單一檔案內；列出六模式、spring-physics、chromatic shockwave、katakana decode rain、risograph paper effects。約 43.6 萬次曝光、215 讚（抓取當下）。
-- **推測**（我的判斷，未證實）：無。
+- **已證實**：貼文：由 Gemini 4 Neon 產生，全部跑在純 2D Canvas、單一檔案內；列出六模式、spring-physics、chromatic shockwave、katakana decode rain、risograph paper effects。約 43.6 萬次曝光、215 讚（抓取當下）。
+- **推測**：無。
 
 ## 作者有沒有公開 prompt 或原始碼
 貼文有連結，未開啟；是否公開原始碼：未查到。
@@ -24,6 +24,3 @@
 
 ## 手機效能風險
 中：每幀重繪大量字元，要降取樣。
-
----
-本頁只有連結與原創簡述，未搬運他人影片、圖片或程式碼。查證日期：2026-12-03（台北時間）。

@@ -10,8 +10,8 @@
 極簡建築事務所首頁，捲動驅動的像素格轉場與圖片揭示。
 
 ## 用到的技術
-- **已證實**（作者或原頁面明說）：貼文：Astro 與 GSAP、scroll-driven pixel transitions、image reveals；附 Codrops 教學文章連結。
-- **推測**（我的判斷，未證實）：無。
+- **已證實**：貼文：Astro 與 GSAP、scroll-driven pixel transitions、image reveals；附 Codrops 教學文章連結。
+- **推測**：無。
 
 ## 作者有沒有公開 prompt 或原始碼
 教學文章有程式碼（Codrops）；本次未開啟，授權未查到。
@@ -24,6 +24,3 @@
 
 ## 手機效能風險
 中：像素格轉場層數多時注意效能。
-
----
-本頁只有連結與原創簡述，未搬運他人影片、圖片或程式碼。查證日期：2026-12-03（台北時間）。
