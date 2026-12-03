@@ -14,7 +14,7 @@
 - **推測**（我的判斷，未證實）：粒子由 Python 逐幀算出後輸出成影片（prompt 寫 render 1,200 frames on a CPU，指向離線算圖，不是即時網頁）。
 
 ## 作者有沒有公開 prompt 或原始碼
-有公開 prompt：作者 2026-12-03 在同串貼出主工作階段交給子代理的完整 prompt（https://x.com/pradeepXkapoor/status/2128275298449830304）。原始碼：未查到。
+有公開 prompt：作者於 2026-12-03 07:49（台北時間）在同串貼出主工作階段交給子代理的完整 prompt（https://x.com/pradeepXkapoor/status/2128275298449830304）。重點：離線算出約 1,200 幀（prompt 寫在 CPU 上渲染），不是即時網頁。本頁只放連結與重點，不複製 prompt 全文。原始碼：未查到。
 
 ## 授權狀況
 未查到（貼文未標授權；prompt 是否可再用未說明，本 repo 不複製其全文）

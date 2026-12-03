@@ -70,6 +70,7 @@ readme = f"""# web-effects-radar：網頁視覺效果巡禮（第一輪）
 
 ## 授權
 本 repo 的文字為整理者原創，採 CC BY 4.0（署名：WOWSCLY）。
+資料整理自公開貼文，版權歸原作者，有問題可請求移除。
 """
 (root/"README.md").write_text(readme, encoding="utf-8")
 print(len(E))

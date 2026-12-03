@@ -9,7 +9,7 @@ add(id=1, slug="char-code-film-source", src="X", name="程式碼字元拼成鯨�
  desc="整支畫面都由程式碼文字字元組成，字元當發光粒子，拼出 3D 鯨魚、動物、抽象圖形與哥德式教堂，鏡頭推拉旋轉，最後回到編輯器畫面。是影片，不是網頁。",
  confirmed="作者說用 Claude Code + Opus 5.5、主要是 Python、沒用外部 repo；後續貼出的 prompt 寫明 1080×1350、30fps、20–40k 個自由粒子、逐字元 3D 位置與景深、原創配樂（合成）。",
  inferred="粒子由 Python 逐幀算出後輸出成影片（prompt 寫 render 1,200 frames on a CPU，指向離線算圖，不是即時網頁）。",
- code="有公開 prompt：作者 2026-12-03 在同串貼出主工作階段交給子代理的完整 prompt（https://x.com/pradeepXkapoor/status/2128275298449830304）。原始碼：未查到。",
+ code="有公開 prompt：作者於 2026-12-03 07:49（台北時間）在同串貼出主工作階段交給子代理的完整 prompt（https://x.com/pradeepXkapoor/status/2128275298449830304）。重點：離線算出約 1,200 幀（prompt 寫在 CPU 上渲染），不是即時網頁。本頁只放連結與重點，不複製 prompt 全文。原始碼：未查到。",
  lic="未查到（貼文未標授權；prompt 是否可再用未說明，本 repo 不複製其全文）",
  repro="可做縮小版：改成網頁即時的『字元粒子』會比離線影片簡單。難度：影片版高，網頁縮小版中。",
  mobile="影片版不適用（是影片）；若改即時網頁，2 萬以上粒子在手機偏高，需降到數千並用 canvas/WebGL 批次繪製。")
