@@ -103,4 +103,102 @@
 
 出處：[dotmatter](https://github.com/Tresnanda/dotmatter)
 
+## 8. 捲動驅動的 3D 地球
+
+![捲動驅動的 3D 地球](assets/css-globe-scroll.gif)
+
+水平與垂直捲動分別轉動一顆點組成的地球，只畫朝向前方的半球。
+
+原理：球面點旋轉（偏航 = 水平捲動、俯仰 = 垂直捲動）後做透視縮放，z < 0 的點不畫；赤道上的點放大。
+
+```
+做一個單一 HTML：用 CSS scroll-driven animation，隱形捲動區的兩軸捲動分別驅動 3D 球的 rotateY 與 rotateX，只建構朝前的半球，赤道上的項目放大。
+```
+
+出處：[@jh3yy](https://x.com/jh3yy/status/2116321049851908266)
+
+## 9. 磁吸按鈕
+
+![磁吸按鈕](assets/magnetic-button.gif)
+
+游標靠近時，按鈕朝游標偏移、文字偏移更多，離開後彈回。
+
+原理：距離小於半徑時，目標偏移 = (游標 − 中心) × 強度；按鈕與文字用不同強度，用 lerp 追目標，離開後目標歸零。
+
+```
+做一個單一 HTML 的磁吸按鈕：游標進入 150px 內，按鈕往游標偏移 35%，文字偏移更多，離開後彈回；點擊範圍跟著按鈕，觸控裝置停用。
+```
+
+出處：[@kodzadev](https://x.com/kodzadev/status/2125952737741345028)
+
+## 10. 游標驅動的 3D 傾斜卡片
+
+![3D 傾斜卡片](assets/tilt-card.gif)
+
+游標在 3×3 感應格的哪一格，卡片就往哪個方向傾斜。
+
+原理：游標偏移對應傾斜角，卡片四個角點做透視投影；角度用 lerp 平滑。純 CSS 做法是用隱形格子配 `:has()` 判斷位置，再用 `@property` 讓角度動畫化。
+
+```
+用純 CSS（不用 JS）做 3D 傾斜卡片：9 個隱形感應格，用 :has() 判斷游標在哪格，@property 動畫化 rotateX/rotateY，加 perspective。
+```
+
+出處：[@elalemanyo](https://x.com/elalemanyo/status/2119892883364835420)
+
+## 11. 故障文字
+
+![故障文字](assets/glitch-text.gif)
+
+文字隨機爆發出 RGB 錯位與切片位移，然後歸位。
+
+原理：爆發期間 R、B 通道往相反方向平移，隨機挑幾條水平切片左右位移，疊掃描線；強度隨時間衰減。
+
+```
+用 GSAP 做故障文字：三個錯位圖層（紅、藍、白），進場用帶狀遮罩掃過，hover 時偏移加大，點擊換下一句。支援 reduced motion。
+```
+
+出處：[@fygura_studio](https://x.com/fygura_studio/status/2119527736217845985)
+
+## 12. 游標跟隨漸隱圖形
+
+![游標跟隨漸隱圖形](assets/cursor-trail-fade.gif)
+
+游標一動，就拖出一串慢慢變大、變透明的圖形，不用點擊。
+
+原理：每一格在游標位置生成圖形並記下出生時間；圖形隨年齡變大、變淡，壽命到了移除。
+
+```
+做一個單一 HTML：游標移動時每格生成一個菱形外框，14 格內放大並淡出後移除。觸控裝置停用，支援 reduced motion。
+```
+
+出處：[yuchirabbit（Threads）](https://www.threads.com/@yuchirabbit/post/DUCevgwE-0d)
+
+## 13. 尾焰扭曲標題文字
+
+![尾焰扭曲標題文字](assets/text-flame-distort.gif)
+
+物體飛過標題，身後的文字被熱浪扭曲並染上暖色。
+
+原理：在尾焰區域（物體後方一段距離內）把每個像素的取樣 y 加上 sin 波偏移，偏移量隨離物體距離衰減；同區域顏色往橘色混合。
+
+```
+做一個單一 HTML：大標題用 canvas 繪製，一個小物體從左飛到右；物體身後 220px 內，標題像素的取樣 y 加上 sin 位移並漸變成橘色。
+```
+
+出處：[@sundyme](https://x.com/sundyme/status/2127792604372979958)
+
+## 14. 捲動逐字亮起
+
+![捲動逐字亮起](assets/scroll-text-reveal.gif)
+
+捲到哪，文字就亮到哪；往回捲會再變暗。
+
+原理：捲動進度對應「已讀到第幾個字」，每個字的亮度 = clamp((進度 × 字數 − 字序) / 軟邊寬)。純 CSS 可用 `animation-timeline: view()` 與 `animation-range`。
+
+```
+用純 CSS 做捲動逐字亮起：把每個字包成 span，animation-timeline: view()，animation-range 讓字依序從暗變亮；用 @supports 包起來，不支援時直接顯示亮的文字。
+```
+
+出處：[@gkurttech](https://x.com/gkurttech/status/2122638812736029133)
+
 ## 索引

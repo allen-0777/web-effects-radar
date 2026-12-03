@@ -211,3 +211,72 @@ add(id=30, slug="our-avatar-char-particles", src="WOWSCLY 自製", name="WOWSCLY
  confirmed="自製：2D canvas、無外部 CDN、手機（寬度小於 600px）只畫 60% 字元、系統開『減少動態』時顯示靜態組好畫面、可輸出單檔 HTML。",
  inferred="無。", code="自有，未公開；本 repo 不放頭貼圖檔與原始 demo。", lic="自有（本 repo 不含）",
  repro="已完成。難度：已做。", mobile="低到中：已做降量與 reduced motion。")
+
+# ---- 第二輪新增 ----
+add(id=31, slug="css-scroll-globe", src="X", name="捲動驅動的 3D 地球（兩軸 CSS scroll-driven animation）",
+ url="https://x.com/jh3yy/status/2116321049851908266", author="@jh3yy", date="2026-10-31T00:07:12Z",
+ desc="用兩個方向的捲動轉動一顆 3D 地球，『最常用』的項目排在赤道上。",
+ confirmed="貼文：two-axis CSS scroll-driven animation 轉動 3D 地球。後續貼文（https://x.com/jh3yy/status/2117701538126962767）說：隱形捲動區驅動旋轉，只建構並顯示球的正面。",
+ inferred="無。", code="貼文附連結（短網址）未開啟；原始碼：未查到。", lic="未查到",
+ repro="可重現概念，難度：中。", mobile="中：球面元素多時要只建構正面。")
+add(id=32, slug="magnetic-button", src="X", name="磁吸按鈕（按鈕與文字分別朝游標偏移）",
+ url="https://x.com/kodzadev/status/2125952737741345028", author="@kodzadev", date="2026-11-26T14:00:05Z",
+ desc="按鈕朝游標傾斜，文字偏移更多，之後彈回；點擊範圍跟著移動，不會躲開點擊。",
+ confirmed="貼文：純 HTML、CSS、JS，零依賴；為其 1000 個小元件系列的第 34 個。", inferred="無。",
+ code="貼文附連結（短網址）未開啟。", lic="未查到", repro="可重現，難度：低。", mobile="低；觸控裝置應停用。")
+add(id=33, slug="css-3d-tilt-button", src="X", name="純 CSS 的游標位置 3D 傾斜按鈕（:has() 感應格）",
+ url="https://x.com/elalemanyo/status/2119892883364835420", author="@elalemanyo", date="2026-11-09T20:40:23Z",
+ desc="用 CSS 重做 Remotion 網站的 3D 按鈕 hover：游標在哪格，按鈕就往哪個方向傾斜。",
+ confirmed="貼文：不用 JS；36 個隱形格子配合 :has() 判斷游標位置，@property 讓傾斜角動畫化。", inferred="無。",
+ code="貼文附連結未開啟。", lic="未查到", repro="可重現，難度：中。", mobile="低到中。")
+add(id=34, slug="gsap-glitch-text", src="X", name="GSAP 故障文字（錯位圖層、hover 加強）",
+ url="https://x.com/fygura_studio/status/2119527736217845985", author="@fygura_studio", date="2026-11-08T20:29:25Z",
+ desc="文字以錯位圖層做故障效果，hover 時更強，點擊換下一句。",
+ confirmed="貼文：free GSAP glitch text effect、React／Next.js、單一檔案、進場帶狀掃過、偏移圖層不會停。", inferred="無。",
+ code="貼文說程式碼在其網站（未開啟）。", lic="未查到", repro="可重現，難度：低。", mobile="低。")
+add(id=35, slug="cursor-follow-fading-shape", src="Threads", name="游標跟隨、慢慢變透明的圖形",
+ url="https://www.threads.com/@yuchirabbit/post/DUCevgwE-0d", author="yuchirabbit", date="2026-01-27（Threads 頁面顯示 01/27/26）",
+ desc="游標移動時，圖形跟著游標並慢慢變透明，不用點擊。",
+ confirmed="貼文原文只有：『請移動游標跟隨慢慢變透明的圖形，滑鼠不用點就像影片跟著那個圖移動』。",
+ inferred="多半是逐格生成並漸隱的圖形（推測，貼文未說明技術）。", code="未查到（頁面只讀到文字）。", lic="未查到",
+ repro="可重現，難度：低。", mobile="低。")
+add(id=36, slug="text-wake-distortion", src="X", name="飛行物尾焰直接扭曲標題文字（概念首屏）",
+ url="https://x.com/sundyme/status/2127792604372979958", author="@sundyme（介紹 @kaolti 的設計）", date="2026-12-01T15:51:04Z",
+ desc="返回艙飛過，尾焰直接作用在標題文字上，比單純的太空背景動畫更能一眼看出公司在做什麼。",
+ confirmed="貼文（簡體中文）：為某太空公司概念首屏，尾焰作用在標題文字上。", inferred="技術未說明。",
+ code="未查到。", lic="未查到", repro="可做簡化版（位移取樣），難度：中。", mobile="中。")
+add(id=37, slug="scroll-driven-text-reveal", src="X", name="捲動逐字亮起（animation-timeline: view()）",
+ url="https://x.com/gkurttech/status/2122638812736029133", author="@gkurttech", date="2026-11-17T10:31:44Z",
+ desc="用 CSS 的 view() 讓動畫進度由元素在視窗中的位置決定，進入時開始、離開時結束。",
+ confirmed="貼文為 CSS 小技巧：view() 搭配 animation-timeline；同系列另有 scroll() 與 animation-range 的貼文。", inferred="逐字亮起是常見應用，非該貼文示範。",
+ code="貼文附連結未開啟。", lic="未查到", repro="可重現，難度：低。需 @supports 退路。", mobile="低。")
+add(id=38, slug="css-3d-nested-layers-scroll", src="X", name="不用 canvas 的 3D CSS 巢狀旋轉層（捲動驅動）",
+ url="https://x.com/BalintFerenczy/status/2116147301823688781", author="@BalintFerenczy", date="2026-10-30T12:36:47Z",
+ desc="一疊巢狀旋轉的圖層，用捲動驅動動畫，再加一個遮罩做淡出。",
+ confirmed="貼文：3D CSS transforms、nested rotated layers、scroll-driven animation、one mask for the fade。", inferred="無。",
+ code="貼文附連結未開啟。", lic="未查到", repro="可重現，難度：中。", mobile="中。")
+add(id=39, slug="view-transitions-page", src="X", name="原生 View Transitions API 的頁面轉場",
+ url="https://x.com/sardor201316/status/2101656285196292336", author="@sardor201316", date="2026-09-20T12:54:39Z",
+ desc="用純 CSS 與原生 View Transitions API 做平滑的換頁轉場。",
+ confirmed="貼文：pure CSS、native View Transitions API、不用重量級 JS 框架。", inferred="無。", code="未查到。", lic="未查到",
+ repro="可重現，難度：低到中。", mobile="低。")
+add(id=40, slug="motion-library-collection", src="網路（Threads 討論整理成的收藏站）", name="Motion Library：327 種網頁動態效果收藏",
+ url="https://free.com.tw/motion-library/", author="Hannah（整理者；介紹文為 free.com.tw）", date="2026-10（介紹文寫收錄至 10 月底）",
+ desc="依元件、時機、情境分類的網頁動效圖庫，每個效果附可複製的 AI 提示詞。",
+ confirmed="介紹文：327 種（CSS 194、GSAP 119、Canvas 14）；站方註明預覽是示意重製、僅供個人參考學習；來源含 Threads 貼文。", inferred="無。",
+ code="只有提示詞，沒有原始碼。", lic="站方標示僅供個人參考學習；商用需自行確認原作者授權", repro="可當靈感庫，不需重現。", mobile="不適用。")
+add(id=41, slug="dot-matrix-hover-reveal", src="網路（作品集網站）", name="HAOQI.DESIGN：點陣解碼 hover 揭示＋捲動速度彎折圖片",
+ url="https://tokenfly.club/en/products/haoqidesign", author="Haoqi Wen（介紹頁為 tokenfly.club）", date="2026-08（介紹頁寫 2026 年 8 月獲獎）",
+ desc="滑過專案圖片時，從中心擴散的點陣解碼效果露出第二張圖；捲動速度讓圖片像紙一樣彎折。",
+ confirmed="介紹頁：Next.js、React、Lenis、Three.js／R3F；作者在 Codrops 有拆解文章。", inferred="無。", code="未查到。", lic="未查到",
+ repro="可重現概念，難度：高。", mobile="高。")
+add(id=42, slug="webgl-scroll-distortion", src="網路（Awwwards）", name="Studio DOT：WebGL 捲動扭曲與拖曳扭曲",
+ url="https://www.awwwards.com/sites/studio-dot-2", author="Studio DOT 團隊", date="2025-06-11（Awwwards 榮譽提名）",
+ desc="捲動與拖曳時，圖片產生 WebGL 扭曲，另有網域捲動器與按鈕 hover 動畫。",
+ confirmed="Awwwards 頁面列出的元素：Webgl scroll distortion、Domain Scroller、Button hover。", inferred="無。", code="未查到。", lic="未查到",
+ repro="可重現概念，難度：高。", mobile="高。")
+add(id=43, slug="two-layer-cursor-follower", src="網路（日文教學）", name="雙層游標追隨（小點先到、外輪慢慢追、hover 變形）",
+ url="https://codequest.work/gsap-threejs-mouse-stalker/", author="CodeQuest.work", date="未查到",
+ desc="小點用短延遲、外輪用長延遲追游標，形成慣性差；懸停連結時變形，按鈕可磁吸。",
+ confirmed="教學頁：gsap.quickTo、duration 與 ease 的建議值、pointer-events:none。", inferred="無。", code="教學內附範例碼（本 repo 未使用）。", lic="未查到",
+ repro="可重現，難度：低。", mobile="低；觸控應停用。")

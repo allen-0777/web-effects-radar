@@ -75,3 +75,11 @@ def make_ink(plate, paper=(244, 238, 224), ink=(40, 34, 44)):
     wash = (1 - np.array(g, dtype=float)[..., None] / 255) * 0.18
     out = np.array(paper, float) * (1 - a - wash).clip(0, 1) + np.array(ink, float) * (a + wash).clip(0, 1)
     return Image.fromarray(out.clip(0, 255).astype("uint8"))
+
+
+def bold(size):
+    """粗體無襯線字型（找不到就退回預設）。"""
+    for p in ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "C:/Windows/Fonts/arialbd.ttf", "/Library/Fonts/Arial Bold.ttf"]:
+        if os.path.exists(p):
+            return ImageFont.truetype(p, size)
+    return ImageFont.load_default()
