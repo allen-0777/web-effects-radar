@@ -297,3 +297,11 @@ add(id=46, slug="named-glitch-effects-54", src="X", name="54 種有名稱的故�
  desc="把 54 種常見的故障與影像特效附上名稱，即時套在使用者上傳的照片。",
  confirmed="貼文（韓文＋英文）：54 named effects、live on your photo；#creativecoding #webgl；附連結（未開啟）。", inferred="無。", code="未查到。", lic="未查到",
  repro="可逐個重現，難度：中。", mobile="中。")
+
+add(id=47, slug="swarm-page-build", src="Threads", name="游標群組由上而下組裝頁面（瀏覽器套件 Swarm Rebuild）",
+ url="https://www.threads.com/@93.70.21/post/Dgekw9QGHdP", author="@93.70.21", date="2026-12-03（Threads 頁面顯示相對時間 9m，抓取時約 15:34 Asia/Taipei）",
+ desc="多個彩色箭頭游標像設計工具的指標，由上而下把個人網站的區塊組裝出來。",
+ confirmed="貼文原文：『發現一個很可愛的瀏覽器套件，看著自己開發的網站被套件自動假裝設計的感覺很舒壓』。影片可見游標飛到空白位置、畫出選取框，再出現標題、圖片與卡片；底部列有數量與進度。套件名稱為 Swarm Rebuild（Chrome 線上應用程式商店）。",
+ inferred="內容是頁面上的 HTML 區塊，套件在上面做覆蓋動畫（依影片觀察，未讀套件原始碼）。",
+ code="未查到（未開啟套件原始碼）。", lic="未查到",
+ repro="可重現概念，難度：中。本 repo 的動圖是原創示意，沒有使用該影片或套件的畫面或程式。", mobile="中；示範為自動播放，不必靠觸控。")

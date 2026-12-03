@@ -299,6 +299,20 @@
 
 出處：[@nono_ai_archive](https://x.com/nono_ai_archive/status/2126247158265319757)
 
+## 22. 游標群組逐塊組裝頁面
+
+![游標群組逐塊組裝頁面](assets/swarm-page-build.gif)
+
+多個帶名牌的彩色游標，把虛構網站的區塊由上而下組裝出來。這是我們的原創示意，不是套件畫面。
+
+原理：每個區塊依序經過游標飛入、畫出帶尺寸標籤的選取框、再揭示內容；頁面自動捲動，讓正在組裝的區塊留在視窗中段。底部列顯示建造者數量與完成進度。
+
+```
+做一個單一 HTML：空白的虛構個人網站，由十來個帶名牌的彩色箭頭游標由上而下組裝。游標沿曲線飛到區塊，畫出藍色選取框與像素尺寸，然後真實 HTML 內容出現、框消失。頁面自動捲動讓正在組裝的區塊留在中間。底部列顯示建造者數量、區塊進度、預覽模式與速度。內容要虛構，不要用真實人物或品牌。
+```
+
+出處：[@93.70.21（Threads）](https://www.threads.com/@93.70.21/post/Dgekw9QGHdP)
+
 ## 索引
 
 | # | 效果 | 作者 | 出處 | 狀態 |
@@ -348,3 +362,4 @@
 | 44 | [Motion Pieces 033 Drivetrain：捲動轉動齒輪與鏈條並切換內容](effects/44-gear-chain-scroll.md) | @TONASY99 | [連結](https://x.com/TONASY99/status/2114643234903454121) | [已實作](#20-齒輪鏈條捲動) |
 | 45 | [背靠背（dos-à-dos）菜單書翻轉互動](effects/45-dos-a-dos-menu-book.md) | @nono_ai_archive | [連結](https://x.com/nono_ai_archive/status/2126247158265319757) | [已實作](#21-背靠背翻書) |
 | 46 | [54 種有名稱的故障／影像特效，直接套在自己的照片上](effects/46-named-glitch-effects-54.md) | @grokcodex | [連結](https://x.com/grokcodex/status/2122355560473641375) | 待實作 |
+| 47 | [游標群組由上而下組裝頁面（瀏覽器套件 Swarm Rebuild）](effects/47-swarm-page-build.md) | @93.70.21 | [連結](https://www.threads.com/@93.70.21/post/Dgekw9QGHdP) | [已實作](#22-游標群組逐塊組裝頁面) |
