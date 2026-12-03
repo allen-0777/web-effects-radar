@@ -313,6 +313,20 @@
 
 出處：[@93.70.21（Threads）](https://www.threads.com/@93.70.21/post/Dgekw9QGHdP)
 
+## 23. 飄落楓葉與光暈
+
+![飄落楓葉與光暈](assets/maple-fall-bloom.gif)
+
+秋天的楓葉一邊旋轉、擺動一邊落下，亮的葉子帶有柔和光暈。這是我們的原創示意，不是原作畫面。
+
+原理：每片葉子有位置、下落速度、旋轉與左右擺動；先畫在暗背景上，把偏亮的像素做高斯模糊後再加回畫面，形成光暈。葉子形狀用多邊形畫出。
+
+```
+做一個單一 HTML：用 canvas 或 three.js 畫夜晚裡飄落的楓葉粒子，每片有漂移與旋轉，顏色從黃到紅。把亮的部分模糊後疊回畫面做 bloom。葉子形狀用程式畫，不要用別人的貼圖或模型。
+```
+
+出處：[Allen 自己的作品『楓葉季』](https://github.com/allen-0777/three2blender)
+
 ## 索引
 
 | # | 效果 | 作者 | 出處 | 狀態 |
@@ -363,3 +377,4 @@
 | 45 | [背靠背（dos-à-dos）菜單書翻轉互動](effects/45-dos-a-dos-menu-book.md) | @nono_ai_archive | [連結](https://x.com/nono_ai_archive/status/2126247158265319757) | [已實作](#21-背靠背翻書) |
 | 46 | [54 種有名稱的故障／影像特效，直接套在自己的照片上](effects/46-named-glitch-effects-54.md) | @grokcodex | [連結](https://x.com/grokcodex/status/2122355560473641375) | 待實作 |
 | 47 | [游標群組由上而下組裝頁面（瀏覽器套件 Swarm Rebuild）](effects/47-swarm-page-build.md) | @93.70.21 | [連結](https://www.threads.com/@93.70.21/post/Dgekw9QGHdP) | [已實作](#22-游標群組逐塊組裝頁面) |
+| 48 | [飄落楓葉與光暈（楓葉季）](effects/48-maple-fall-bloom.md) | 作者本人 | [連結](https://github.com/allen-0777/three2blender) | [已實作](#23-飄落楓葉與光暈) |

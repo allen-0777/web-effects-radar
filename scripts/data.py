@@ -305,3 +305,12 @@ add(id=47, slug="swarm-page-build", src="Threads", name="游標群組由上而�
  inferred="內容是頁面上的 HTML 區塊，套件在上面做覆蓋動畫（依影片觀察，未讀套件原始碼）。",
  code="未查到（未開啟套件原始碼）。", lic="未查到",
  repro="可重現概念，難度：中。本 repo 的動圖是原創示意，沒有使用該影片或套件的畫面或程式。", mobile="中；示範為自動播放，不必靠觸控。")
+
+add(id=48, slug="maple-fall-bloom", src="作者本人公開 repo", name="飄落楓葉與光暈（楓葉季）",
+ url="https://github.com/allen-0777/three2blender", author="作者本人", date="未查到",
+ desc="夜晚的樹林裡，程式畫出的楓葉粒子一邊旋轉、擺動一邊落下，亮的葉子帶有柔和光暈。",
+ confirmed="作者本人的作品『楓葉季』：用 three.js 做的 3D 楓樹林，含飄落楓葉與後期光暈。公開原始碼在上述連結。",
+ inferred="無。",
+ code="原作有公開原始碼；本 repo 的動圖是原創示意，沒有使用原作的圖、模型、貼圖或程式。",
+ lic="作者本人作品，未另附授權",
+ repro="可重現概念，難度：中。", mobile="中。")
