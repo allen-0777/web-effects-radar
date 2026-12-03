@@ -280,3 +280,20 @@ add(id=43, slug="two-layer-cursor-follower", src="網路（日文教學）", nam
  desc="小點用短延遲、外輪用長延遲追游標，形成慣性差；懸停連結時變形，按鈕可磁吸。",
  confirmed="教學頁：gsap.quickTo、duration 與 ease 的建議值、pointer-events:none。", inferred="無。", code="教學內附範例碼（本 repo 未使用）。", lic="未查到",
  repro="可重現，難度：低。", mobile="低；觸控應停用。")
+
+# ---- 第三輪新增 ----
+add(id=44, slug="gear-chain-scroll", src="X", name="Motion Pieces 033 Drivetrain：捲動轉動齒輪與鏈條並切換內容",
+ url="https://x.com/TONASY99/status/2114643234903454121", author="@TONASY99（とな）", date="2026-10-26T09:00:10Z",
+ desc="用齒輪與鏈條做網站演出，捲動時鏈條轉動，內容跟著切換。",
+ confirmed="貼文（日文）：自主制作 Motion Pieces 033；WebGL／Three.js／TypeScript；附線上展示頁 https://motion-pieces.pages.dev/drivetrain/（未開啟）。", inferred="無。",
+ code="未查到。", lic="未查到", repro="可重現概念，難度：高（3D 模型與同步）。", mobile="高。")
+add(id=45, slug="dos-a-dos-menu-book", src="X", name="背靠背（dos-à-dos）菜單書翻轉互動",
+ url="https://x.com/nono_ai_archive/status/2126247158265319757", author="@nono_ai_archive", date="2026-11-27T09:30:00Z",
+ desc="一本兩面都是封面的菜單書，翻轉後換到另一面，適合咖啡廳與餐廳的網頁菜單。",
+ confirmed="貼文（韓文）：用 GPT 做的菜單書互動，套用 dos-à-dos 裝幀；附 91 秒影片（未下載）。", inferred="無。", code="未查到。", lic="未查到",
+ repro="可重現，難度：中。", mobile="中。")
+add(id=46, slug="named-glitch-effects-54", src="X", name="54 種有名稱的故障／影像特效，直接套在自己的照片上",
+ url="https://x.com/grokcodex/status/2122355560473641375", author="@grokcodex", date="2026-11-16T15:46:11Z",
+ desc="把 54 種常見的故障與影像特效附上名稱，即時套在使用者上傳的照片。",
+ confirmed="貼文（韓文＋英文）：54 named effects、live on your photo；#creativecoding #webgl；附連結（未開啟）。", inferred="無。", code="未查到。", lic="未查到",
+ repro="可逐個重現，難度：中。", mobile="中。")

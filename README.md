@@ -201,6 +201,104 @@
 
 出處：[@gkurttech](https://x.com/gkurttech/status/2122638812736029133)
 
+## 15. 巢狀 3D 旋轉層
+
+![巢狀 3D 旋轉層](assets/nested-layers-scroll.gif)
+
+一疊巢狀方框隨捲動逐層旋轉，遠處淡出。
+
+原理：每層旋轉角 = 捲動進度 × 層序 × 係數，透視投影；亮度依深度遞減，等於一個淡出遮罩。
+
+```
+用純 CSS 做：十幾層巢狀方框，用 scroll-driven animation 讓每層 rotate 依序遞增，transform-style: preserve-3d，加一個 mask 淡出遠處。
+```
+
+出處：[@BalintFerenczy](https://x.com/BalintFerenczy/status/2116147301823688781)
+
+## 16. View Transitions 換頁轉場
+
+![View Transitions 換頁轉場](assets/view-transition.gif)
+
+列表卡片放大成詳情頁標題區，其餘內容淡入淡出。
+
+原理：新舊頁面各拍快照；相同 view-transition-name 的元素在兩張快照間插值位置與尺寸，其餘交叉淡化。
+
+```
+用原生 View Transitions API 做換頁轉場：給卡片與詳情標題相同的 view-transition-name，document.startViewTransition 包住 DOM 切換，不支援時直接切換。
+```
+
+出處：[@sardor201316](https://x.com/sardor201316/status/2101656285196292336)
+
+## 17. 點陣解碼 hover 揭示
+
+![點陣解碼 hover 揭示](assets/dot-matrix-reveal.gif)
+
+滑過圖片時，從中心擴散的點陣解碼露出第二張圖。
+
+原理：畫面切成格；每格距離加隨機抖動，半徑掃過時邊緣先出現縮放的圓點，之後整格換成圖 B。
+
+```
+用 canvas 或 WebGL 做點陣 hover 揭示：圖 A 上疊圖 B，格子 10px，從游標處擴散，邊緣格以圓點大小漸變，離開時反向。
+```
+
+出處：[HAOQI.DESIGN 介紹頁](https://tokenfly.club/en/products/haoqidesign)
+
+## 18. 捲動扭曲圖片
+
+![捲動扭曲圖片](assets/scroll-distortion.gif)
+
+捲動越快，圖片越彎、色差越大，停下後回正。
+
+原理：捲動速度平滑後當作 uniform；每列位移 = 速度 × sin(位置)，R、B 通道朝相反方向多位移。
+
+```
+用 Three.js 或 OGL 做捲動扭曲：把圖貼在平面上，fragment shader 依平滑後的捲動速度彎曲並分離 RGB，停止捲動後衰減回零。
+```
+
+出處：[Studio DOT（Awwwards）](https://www.awwwards.com/sites/studio-dot-2)
+
+## 19. 雙層游標追隨
+
+![雙層游標追隨](assets/two-layer-cursor.gif)
+
+小點幾乎即時、外輪較慢，停在連結上時外輪變形包住連結。
+
+原理：每格 pos += (目標 − pos) × 係數，點 0.6、輪 0.14（等同 gsap.quickTo 短／長 duration）；hover 時輪的目標改成連結矩形。
+
+```
+用 GSAP quickTo 做雙層游標：小點 duration 0.1、外輪 0.5，外輪 pointer-events:none；hover 連結時外輪變成包住連結的圓角框。觸控裝置停用。
+```
+
+出處：[CodeQuest.work 教學](https://codequest.work/gsap-threejs-mouse-stalker/)
+
+## 20. 齒輪鏈條捲動
+
+![齒輪鏈條捲動](assets/gear-chain-scroll.gif)
+
+捲動時兩個齒輪與環繞的鏈條轉動，內容章節跟著切換。
+
+原理：捲動進度決定齒輪角度與鏈節沿環形路徑的偏移；章節 = floor(進度 × 章數)。
+
+```
+用 Three.js 或 SVG 做捲動演出：兩個齒輪與一圈鏈節，捲動進度驅動旋轉與鏈節偏移，進度過 1/3、2/3 時切換章節文字。
+```
+
+出處：[@TONASY99](https://x.com/TONASY99/status/2114643234903454121)
+
+## 21. 背靠背翻書
+
+![背靠背翻書](assets/dos-a-dos-book.gif)
+
+一本兩面都是封面的書，翻轉 180 度後換到另一面。
+
+原理：書沿垂直軸旋轉 θ，寬度 = cosθ × 原寬、近側略高做透視；過 90 度後改畫另一面封面。
+
+```
+用 CSS 3D 做背靠背菜單書：兩個封面背對背，點擊時 rotateY(180deg)，perspective 800px，backface-visibility: hidden，兩面各是一份菜單。
+```
+
+出處：[@nono_ai_archive](https://x.com/nono_ai_archive/status/2126247158265319757)
+
 ## 索引
 
 | # | 效果 | 作者 | 出處 | 狀態 |
@@ -241,9 +339,12 @@
 | 35 | [游標跟隨、慢慢變透明的圖形](effects/35-cursor-follow-fading-shape.md) | yuchirabbit | [連結](https://www.threads.com/@yuchirabbit/post/DUCevgwE-0d) | [已實作](#12-游標跟隨漸隱圖形) |
 | 36 | [飛行物尾焰直接扭曲標題文字（概念首屏）](effects/36-text-wake-distortion.md) | @sundyme | [連結](https://x.com/sundyme/status/2127792604372979958) | [已實作](#13-尾焰扭曲標題文字) |
 | 37 | [捲動逐字亮起（animation-timeline: view()）](effects/37-scroll-driven-text-reveal.md) | @gkurttech | [連結](https://x.com/gkurttech/status/2122638812736029133) | [已實作](#14-捲動逐字亮起) |
-| 38 | [不用 canvas 的 3D CSS 巢狀旋轉層（捲動驅動）](effects/38-css-3d-nested-layers-scroll.md) | @BalintFerenczy | [連結](https://x.com/BalintFerenczy/status/2116147301823688781) | 待實作 |
-| 39 | [原生 View Transitions API 的頁面轉場](effects/39-view-transitions-page.md) | @sardor201316 | [連結](https://x.com/sardor201316/status/2101656285196292336) | 待實作 |
+| 38 | [不用 canvas 的 3D CSS 巢狀旋轉層（捲動驅動）](effects/38-css-3d-nested-layers-scroll.md) | @BalintFerenczy | [連結](https://x.com/BalintFerenczy/status/2116147301823688781) | [已實作](#15-巢狀-3d-旋轉層) |
+| 39 | [原生 View Transitions API 的頁面轉場](effects/39-view-transitions-page.md) | @sardor201316 | [連結](https://x.com/sardor201316/status/2101656285196292336) | [已實作](#16-view-transitions-換頁轉場) |
 | 40 | [Motion Library：327 種網頁動態效果收藏](effects/40-motion-library-collection.md) | Hannah | [連結](https://free.com.tw/motion-library/) | 待實作 |
-| 41 | [HAOQI.DESIGN：點陣解碼 hover 揭示＋捲動速度彎折圖片](effects/41-dot-matrix-hover-reveal.md) | Haoqi Wen | [連結](https://tokenfly.club/en/products/haoqidesign) | 待實作 |
-| 42 | [Studio DOT：WebGL 捲動扭曲與拖曳扭曲](effects/42-webgl-scroll-distortion.md) | Studio DOT 團隊 | [連結](https://www.awwwards.com/sites/studio-dot-2) | 待實作 |
-| 43 | [雙層游標追隨（小點先到、外輪慢慢追、hover 變形）](effects/43-two-layer-cursor-follower.md) | CodeQuest.work | [連結](https://codequest.work/gsap-threejs-mouse-stalker/) | 待實作 |
+| 41 | [HAOQI.DESIGN：點陣解碼 hover 揭示＋捲動速度彎折圖片](effects/41-dot-matrix-hover-reveal.md) | Haoqi Wen | [連結](https://tokenfly.club/en/products/haoqidesign) | [已實作](#17-點陣解碼-hover-揭示) |
+| 42 | [Studio DOT：WebGL 捲動扭曲與拖曳扭曲](effects/42-webgl-scroll-distortion.md) | Studio DOT 團隊 | [連結](https://www.awwwards.com/sites/studio-dot-2) | [已實作](#18-捲動扭曲圖片) |
+| 43 | [雙層游標追隨（小點先到、外輪慢慢追、hover 變形）](effects/43-two-layer-cursor-follower.md) | CodeQuest.work | [連結](https://codequest.work/gsap-threejs-mouse-stalker/) | [已實作](#19-雙層游標追隨) |
+| 44 | [Motion Pieces 033 Drivetrain：捲動轉動齒輪與鏈條並切換內容](effects/44-gear-chain-scroll.md) | @TONASY99 | [連結](https://x.com/TONASY99/status/2114643234903454121) | [已實作](#20-齒輪鏈條捲動) |
+| 45 | [背靠背（dos-à-dos）菜單書翻轉互動](effects/45-dos-a-dos-menu-book.md) | @nono_ai_archive | [連結](https://x.com/nono_ai_archive/status/2126247158265319757) | [已實作](#21-背靠背翻書) |
+| 46 | [54 種有名稱的故障／影像特效，直接套在自己的照片上](effects/46-named-glitch-effects-54.md) | @grokcodex | [連結](https://x.com/grokcodex/status/2122355560473641375) | 待實作 |
