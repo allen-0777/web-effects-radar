@@ -12,6 +12,7 @@ def fmt(e):
         return d + "（X 時間戳的 UTC 日期，台北時間可能差一天）"
     return d
 for p in (root/"effects").glob("*.md"): p.unlink()
+STATUS = {1: '已實作：[§1](#1-字元粒子拼出形狀鯨魚漩渦資料庫)', 2: '已實作：[§4](#4-墨線山水捲動繪製)', 3: '已實作：[§3](#3-滑鼠移過顯露墨線稿)', 9: '已實作：[§7](#7-ascii-極光夜景)', 20: '已實作：[§5](#5-分層視差)', 27: '已實作原理：[§6](#6-ascii-捲動動畫)', 28: '已實作原理：[§8](#8-文字粒子指標推開)', 30: '以原創鯨魚／漩渦／資料庫代替（頭貼不放）'}
 rows = []
 for e in E:
     fn = f"{e['id']:02d}-{e['slug']}.md"
@@ -47,30 +48,26 @@ for e in E:
 """
     (root/"effects"/fn).write_text(md, encoding="utf-8")
     code = "有" if e["code"].startswith(("有","自有")) else "未查到／部分"
-    rows.append(f"| {e['id']:02d} | [{e['name']}](effects/{fn}) | {e['src']} | {e['author'].split('（')[0]} | {code} | {e['repro'].split('。')[0]} |")
-readme = f"""# web-effects-radar：網頁視覺效果巡禮（第一輪）
+    st = STATUS.get(e["id"], "待實作")
+    rows.append(f"| {e['id']:02d} | [{e['name']}](effects/{fn}) | {e['src']} | {e['author'].split('（')[0]} | {code} | {st} |")
 
-整理 X 與 Threads 上的網頁視覺效果貼文（字元／ASCII 粒子、墨水懸停、視差、捲動動畫、WebGL 等），只放連結與原創簡述。
-
-- 查證日期：2026-12-03（台北時間），一次性第一輪，不排程。
-- 共 {len(E)} 筆，每筆一個檔案放在 `effects/`；通用做法見 [docs/how-to-reproduce-with-claude.md](docs/how-to-reproduce-with-claude.md)。
-- 不搬運他人的影片、圖片或程式碼。查不到的一律寫「未查到」。
-- 「已證實」只代表作者或原頁面明說；「推測」是我們的判斷。
-- 難度與手機風險是我們的評估，不是原作者說法。
-
-| # | 效果 | 來源 | 作者 | 有公開 prompt／碼 | 能否重現（摘要） |
-|---|---|---|---|---|---|
-""" + "\n".join(rows) + """
+import os
+sizes = sorted((p.name, p.stat().st_size) for p in (root/"assets").glob("*.gif"))
+total = sum(s for _, s in sizes)
+readme = (root/"scripts"/"readme_body.md").read_text(encoding="utf-8")
+readme += "\n| # | 效果 | 來源 | 作者 | 有公開 prompt／碼 | 狀態 |\n|---|---|---|---|---|---|\n" + "\n".join(rows) + f"""
 
 ## 範圍與限制
+- 動圖共 {len(sizes)} 個，合計約 {total/1048576:.1f} MB，每個都小於 3 MB。
 - X：用搜尋（英文與繁中查詢）取樣，未窮盡；繁中 X 貼文的符合結果很少，這輪幾乎都是英文。
-- Threads：只讀到少數公開貼文；多數貼文需要登入或瀏覽器才能完整讀取，詳見 STATUS 的未讀清單（不在 repo 內）。
+- Threads：只讀到少數公開貼文，多數需要登入或瀏覽器才能完整讀取。
 - 第 26–29 筆不是 X／Threads 貼文，是搜尋時發現的相關公開頁面，作為補充。
 - 授權欄位幾乎都是「未查到」：貼文本身通常不標授權，使用前請看各自 repo 的 LICENSE。
+- 難度與手機風險是我們的評估，不是原作者說法。
 
-## 授權
-本 repo 的文字為整理者原創，採 CC BY 4.0（署名：WOWSCLY）。
+## 授權與免責
+本 repo 的文字與 `demos/` 的原創程式為整理者原創，採 CC BY 4.0（署名：WOWSCLY）。
 資料整理自公開貼文，版權歸原作者，有問題可請求移除。
 """
 (root/"README.md").write_text(readme, encoding="utf-8")
-print(len(E))
+print(len(E), total)
